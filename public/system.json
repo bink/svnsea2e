@@ -1,11 +1,12 @@
 {
-  "name": "svnsea2e",
+  "id": "svnsea2e",
   "title": "7th Sea Second Edition (Unofficial)",
   "description": "The 7th Sea Second Edition (Unofficial) system for FoundryVTT!",
   "version": "3.3.4",
   "compatibility": {
-    "minimum": "12.329",
-    "verified": "12.341"
+    "minimum": 13,
+    "verified": 13,
+    "maximum": 13
   },
   "templateVersion": 3,
   "authors": [
