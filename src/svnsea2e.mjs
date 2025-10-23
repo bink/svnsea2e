@@ -114,86 +114,86 @@ Hooks.once('init', async function () {
   registerSystemSettings();
 
   // Register sheet application classes
-  Actors.unregisterSheet('core', ActorSheet);
-  Actors.registerSheet('svnsea2e', ActorSheetSS2ePlayerCharacter, {
+  foundry.documents.collections.Actors.unregisterSheet('core', foundry.appv1.sheets.ActorSheet);
+  foundry.documents.collections.Actors.registerSheet('svnsea2e', ActorSheetSS2ePlayerCharacter, {
     types: [ActorType.PLAYER],
     makeDefault: true,
   });
-  Actors.registerSheet('svnsea2e', ActorSheetSS2eHero, {
+  foundry.documents.collections.Actors.registerSheet('svnsea2e', ActorSheetSS2eHero, {
     types: [ActorType.HERO],
     makeDefault: true,
   });
-  Actors.registerSheet('svnsea2e', ActorSheetSS2eBrute, {
+  foundry.documents.collections.Actors.registerSheet('svnsea2e', ActorSheetSS2eBrute, {
     types: [ActorType.BRUTE],
     makeDefault: true,
   });
-  Actors.registerSheet('svnsea2e', ActorSheetSS2eMonster, {
+  foundry.documents.collections.Actors.registerSheet('svnsea2e', ActorSheetSS2eMonster, {
     types: [ActorType.MONSTER],
     makeDefault: true,
   });
-  Actors.registerSheet('svnsea2e', ActorSheetSS2eVillain, {
+  foundry.documents.collections.Actors.registerSheet('svnsea2e', ActorSheetSS2eVillain, {
     types: [ActorType.VILLAIN],
     makeDefault: true,
   });
-  Actors.registerSheet('svnsea2e', ActorSheetSS2eShip, {
+  foundry.documents.collections.Actors.registerSheet('svnsea2e', ActorSheetSS2eShip, {
     types: [ActorType.SHIP],
     makeDefault: true,
   });
-  Actors.registerSheet('svnsea2e', ActorSheetSS2eDangerPts, {
+  foundry.documents.collections.Actors.registerSheet('svnsea2e', ActorSheetSS2eDangerPts, {
     types: [ActorType.DANGERPOINTS],
     makeDefault: true,
   });
 
-  Items.unregisterSheet('core', ItemSheet);
-  Items.registerSheet('svnsea2e', ItemSheetSS2eAdvantage, {
+  foundry.documents.collections.Items.unregisterSheet('core', foundry.appv1.sheets.ItemSheet);
+  foundry.documents.collections.Items.registerSheet('svnsea2e', ItemSheetSS2eAdvantage, {
     types: [ItemTypes.ADVANTAGE],
     makeDefault: true,
   });
-  Items.registerSheet('svnsea2e', ItemSheetSS2eArtifact, {
+  foundry.documents.collections.Items.registerSheet('svnsea2e', ItemSheetSS2eArtifact, {
     types: [ItemTypes.ARTIFACT],
     makeDefault: true,
   });
-  Items.registerSheet('svnsea2e', ItemSheetSS2eBackground, {
+  foundry.documents.collections.Items.registerSheet('svnsea2e', ItemSheetSS2eBackground, {
     types: [ItemTypes.BACKGROUND],
     makeDefault: true,
   });
-  Items.registerSheet('svnsea2e', ItemSheetSS2eDuelStyle, {
+  foundry.documents.collections.Items.registerSheet('svnsea2e', ItemSheetSS2eDuelStyle, {
     types: [ItemTypes.DUEL_STYLE],
     makeDefault: true,
   });
-  Items.registerSheet('svnsea2e', ItemSheetSS2eMonsterQuality, {
+  foundry.documents.collections.Items.registerSheet('svnsea2e', ItemSheetSS2eMonsterQuality, {
     types: [ItemTypes.MONSTER_QUALITY],
     makeDefault: true,
   });
-  Items.registerSheet('svnsea2e', ItemSheetSS2eScheme, {
+  foundry.documents.collections.Items.registerSheet('svnsea2e', ItemSheetSS2eScheme, {
     types: [ItemTypes.SCHEME],
     makeDefault: true,
   });
-  Items.registerSheet('svnsea2e', ItemSheetSS2eSecretSociety, {
+  foundry.documents.collections.Items.registerSheet('svnsea2e', ItemSheetSS2eSecretSociety, {
     types: [ItemTypes.SECRET_SOCIETY],
     makeDefault: true,
   });
-  Items.registerSheet('svnsea2e', ItemSheetSS2eShipAdventure, {
+  foundry.documents.collections.Items.registerSheet('svnsea2e', ItemSheetSS2eShipAdventure, {
     types: [ItemTypes.SHIP_ADVENTURE],
     makeDefault: true,
   });
-  Items.registerSheet('svnsea2e', ItemSheetSS2eShipBackground, {
+  foundry.documents.collections.Items.registerSheet('svnsea2e', ItemSheetSS2eShipBackground, {
     types: [ItemTypes.SHIP_BACKGROUND],
     makeDefault: true,
   });
-  Items.registerSheet('svnsea2e', ItemSheetSS2eSorcery, {
+  foundry.documents.collections.Items.registerSheet('svnsea2e', ItemSheetSS2eSorcery, {
     types: [ItemTypes.SORCERY],
     makeDefault: true,
   });
-  Items.registerSheet('svnsea2e', ItemSheetSS2eStory, {
+  foundry.documents.collections.Items.registerSheet('svnsea2e', ItemSheetSS2eStory, {
     types: [ItemTypes.STORY],
     makeDefault: true,
   });
-  Items.registerSheet('svnsea2e', ItemSheetSS2eVirtue, {
+  foundry.documents.collections.Items.registerSheet('svnsea2e', ItemSheetSS2eVirtue, {
     types: [ItemTypes.VIRTUE],
     makeDefault: true,
   });
-  Items.registerSheet('svnsea2e', ItemSheetSS2eHubris, {
+  foundry.documents.collections.Items.registerSheet('svnsea2e', ItemSheetSS2eHubris, {
     types: [ItemTypes.HUBRIS],
     makeDefault: true,
   });
@@ -371,7 +371,7 @@ Hooks.on('renderActorDirectory', (app, html, data) => {
     button.addEventListener('click', () => {
       game.svnsea2e.toolbox.render(true);
     });
-    html.find('.header-actions').after(button);
+    $(html).find('.header-actions').after(button);
   }
 });
 

@@ -6,7 +6,7 @@ import AdvantageSelector from '../../apps/advantage-selector.js';
  * Extend the basic ItemSheet with some very simple modifications
  * @extends {ItemSheet}
  */
-export class ItemSheetSS2e extends ItemSheet {
+export class ItemSheetSS2e extends foundry.appv1.sheets.ItemSheet {
   /** @override */
   static get defaultOptions() {
     return foundry.utils.mergeObject(super.defaultOptions, {

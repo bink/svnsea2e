@@ -9,7 +9,7 @@ import { roll } from '../../roll/roll.js';
  * This sheet is an Abstract layer which is not used.
  * @extends {ActorSheet}
  */
-export default class ActorSheetSS2e extends ActorSheet {
+export default class ActorSheetSS2e extends foundry.appv1.sheets.ActorSheet {
   /** @override */
   static get defaultOptions() {
     return foundry.utils.mergeObject(super.defaultOptions, {
